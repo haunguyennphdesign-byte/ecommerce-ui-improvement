@@ -1,0 +1,184 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>JavaScript Labs – Nguyễn Phúc Hậu</title>
+  <meta name="description" content="Portfolio thực hành JavaScript Lab 08, 09, 10 – Phát triển ứng dụng TMĐT, Đại học Kinh tế TP.HCM.">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Bitter:wght@500;700;800&family=DM+Sans:wght@400;500;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+<header class="site-header">
+  <div class="wrap">
+    <a class="brand" href="#top">JS<span>/</span>Labs</a>
+    <button class="nav-toggle" id="navToggle" aria-expanded="false" aria-controls="siteNav">Menu</button>
+    <nav class="site-nav" id="siteNav" aria-label="Điều hướng chính">
+      <a href="#gioi-thieu">Giới thiệu</a>
+      <a href="#bai-lab">Ba bài Lab</a>
+      <a href="#kien-thuc">Kiến thức</a>
+      <a href="#demo">Giỏ hàng demo</a>
+      <a href="#tu-danh-gia">Tự đánh giá</a>
+    </nav>
+  </div>
+</header>
+
+<main id="top">
+  <!-- 3.1 Thông tin cá nhân -->
+  <section class="hero" aria-labelledby="ten">
+    <div class="wrap">
+      <div class="portrait">
+        <img src="assets/avatar.jpg" width="640" height="640" alt="Ảnh chân dung Nguyễn Phúc Hậu">
+      </div>
+      <div>
+        <h1 id="ten">Nguyễn Phúc Hậu</h1>
+        <p class="role">Sinh viên Đại học Kinh tế TP.HCM (UEH) – môn Phát triển ứng dụng TMĐT</p>
+        <dl class="facts">
+          <dt>Mã số sinh viên</dt><dd>88252020074</dd>
+          <dt>Lớp học phần</dt><dd>26C3INF50902701</dd>
+          <dt>Giảng viên</dt><dd>TS Nguyễn Mạnh Tuấn</dd>
+          <dt>Chương</dt><dd>Chương 4: JavaScript (Lab 08, 09, 10)</dd>
+        </dl>
+        <div class="actions">
+          <!-- TODO: thay YOUR_GITHUB_USERNAME bằng tên tài khoản GitHub thật -->
+          <a class="btn" href="https://github.com/YOUR_GITHUB_USERNAME" target="_blank" rel="noopener">GitHub cá nhân</a>
+          <a class="btn ghost" href="#bai-lab">Xem ba bài Lab</a>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- 3.2 Giới thiệu về bài thực hành -->
+  <section id="gioi-thieu" aria-labelledby="h-gioi-thieu">
+    <div class="wrap">
+      <h2 id="h-gioi-thieu">Mình làm ba bài Lab này để làm gì?</h2>
+      <p>Ba bài Lab giúp mình chuyển từ trang web tĩnh sang trang web biết phản hồi người dùng: viết được các hàm và đối tượng JavaScript, chọn và sửa nội dung trang bằng DOM, bắt sự kiện như nhấp chuột hay rê chuột, rồi dùng jQuery để viết ngắn gọn hơn và gọi dữ liệu từ máy chủ.</p>
+      <p>JavaScript là ngôn ngữ chạy ngay trên trình duyệt, nên nó là phần tạo ra mọi tương tác mà khách hàng thấy trên một website bán hàng: kiểm tra biểu mẫu, cập nhật giỏ hàng, hiệu ứng ảnh sản phẩm.</p>
+    </div>
+  </section>
+
+  <!-- 3.3 Danh sách và liên kết các bài Lab -->
+  <section id="bai-lab" class="alt" aria-labelledby="h-bai-lab">
+    <div class="wrap">
+      <h2 id="h-bai-lab">Ba bài Lab</h2>
+      <p>Mỗi Lab có một trang danh sách Exercise; từ đó mở từng bài chạy thật hoặc xem mã nguồn.</p>
+      <div class="lab-grid">
+        <article class="lab-card">
+          <h3>Lab 08</h3>
+          <div class="sub">JavaScript 1: Language Foundations</div>
+          <p>Cú pháp, biến, hàm, đối tượng có sẵn (String, Date, Math), mảng và đối tượng tự định nghĩa.</p>
+          <div class="count">11 Exercise + 1 bài bổ sung</div>
+          <a class="btn" href="Lab08/index.html">Mở Lab 08</a>
+        </article>
+        <article class="lab-card">
+          <h3>Lab 09</h3>
+          <div class="sub">JavaScript 2: DOM and Events</div>
+          <p>Chọn và sửa phần tử HTML, tạo/xoá phần tử, xử lý sự kiện, làm việc với biểu mẫu và kiểm tra dữ liệu.</p>
+          <div class="count">8 Exercise</div>
+          <a class="btn" href="Lab09/index.html">Mở Lab 09</a>
+        </article>
+        <article class="lab-card">
+          <h3>Lab 10</h3>
+          <div class="sub">JavaScript 3: jQuery</div>
+          <p>Bộ chọn, sự kiện, thao tác DOM, hiệu ứng và hoạt ảnh, gửi GET request và xử lý kết quả bằng jqXHR.</p>
+          <div class="count">10 Exercise</div>
+          <a class="btn" href="Lab10/index.html">Mở Lab 10</a>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- 3.4 Những kiến thức và kỹ năng đã học được -->
+  <section id="kien-thuc" aria-labelledby="h-kien-thuc">
+    <div class="wrap">
+      <h2 id="h-kien-thuc">Mình đã học được gì</h2>
+      <div class="tabs" role="tablist" aria-label="Kiến thức theo từng Lab">
+        <button class="tab" role="tab" id="tab-1" aria-controls="panel-1" aria-selected="true">Lab 08</button>
+        <button class="tab" role="tab" id="tab-2" aria-controls="panel-2" aria-selected="false" tabindex="-1">Lab 09</button>
+        <button class="tab" role="tab" id="tab-3" aria-controls="panel-3" aria-selected="false" tabindex="-1">Lab 10</button>
+      </div>
+
+      <div class="tabpanel" role="tabpanel" id="panel-1" aria-labelledby="tab-1">
+        <ul>
+          <li>Nhúng JavaScript vào trang theo ba cách (nhúng trong HTML, file ngoài, và <code>&lt;noscript&gt;</code> cho trường hợp bị tắt), rồi dùng Console để xem giá trị biến và đọc thông báo lỗi.</li>
+          <li>Phân biệt chuỗi dạng literal với đối tượng <code>String</code>, và vì sao <code>==</code> và <code>===</code> cho kết quả khác nhau.</li>
+          <li>Dùng mảng và vòng lặp để dựng bảng lịch tháng; viết hàm có tham số, giá trị trả về, và truyền hàm như một tham số.</li>
+          <li>Tạo đối tượng bằng constructor, rồi lưu nhiều đối tượng trong một mảng và duyệt bằng <code>for...in</code>.</li>
+        </ul>
+        <p class="ecom"><strong>Dùng cho website TMĐT</strong>Đối tượng <code>order</code> với giá, số lượng và phương thức <code>total()</code> chính là mô hình đơn giản của một dòng trong giỏ hàng.</p>
+      </div>
+
+      <div class="tabpanel" role="tabpanel" id="panel-2" aria-labelledby="tab-2" hidden>
+        <ul>
+          <li>Chọn phần tử bằng <code>getElementById</code>, <code>querySelector</code>… và đọc/sửa nội dung, thuộc tính, kiểu hiển thị.</li>
+          <li>Đi theo cây DOM (nút cha, nút con, nút anh em), tạo phần tử mới và xoá phần tử cũ.</li>
+          <li>Gắn bộ lắng nghe sự kiện <code>click</code>, <code>mouseover</code>, <code>mouseout</code>, <code>focus</code>, <code>blur</code>; hiểu vì sao mã phải chờ sự kiện <code>load</code>.</li>
+          <li>Kiểm tra biểu mẫu: chặn gửi bằng <code>preventDefault()</code> khi còn ô trống và hiện lỗi ngay trong trang.</li>
+        </ul>
+        <p class="ecom"><strong>Dùng cho website TMĐT</strong>Kiểm tra biểu mẫu đăng ký, đổi màu ô đang nhập, ẩn/hiện mô tả sản phẩm bằng một nút bấm.</p>
+      </div>
+
+      <div class="tabpanel" role="tabpanel" id="panel-3" aria-labelledby="tab-3" hidden>
+        <ul>
+          <li>Nạp jQuery từ CDN kèm bản dự phòng nằm trong repository, phòng khi CDN không truy cập được.</li>
+          <li>Dùng bộ chọn cơ bản và nâng cao (<code>:password</code>, <code>:nth-child</code>, <code>:contains</code>); một lệnh áp dụng được cho cả tập phần tử.</li>
+          <li>Gắn và gỡ sự kiện với <code>on()</code>/<code>off()</code>, chèn phần tử bằng <code>after</code>, <code>before</code>, <code>append</code>, <code>prepend</code>.</li>
+          <li>Tạo hiệu ứng <code>fadeIn</code>, <code>slideToggle</code>, <code>animate</code>; gọi <code>$.get()</code> và xử lý <code>done</code>, <code>fail</code>, <code>always</code> của jqXHR.</li>
+        </ul>
+        <p class="ecom"><strong>Dùng cho website TMĐT</strong>Xem trước ảnh sản phẩm khi rê chuột, hiện biểu tượng đang tải trong lúc lấy danh sách sản phẩm từ máy chủ.</p>
+      </div>
+    </div>
+  </section>
+
+  <!-- Demo tương tác: giỏ hàng -->
+  <section id="demo" class="alt" aria-labelledby="h-demo">
+    <div class="wrap">
+      <h2 id="h-demo">Thử ngay: giỏ hàng nhỏ viết bằng JavaScript</h2>
+      <p>Trang này dùng chính những kỹ thuật của ba Lab: đối tượng sản phẩm (Lab 08), tạo và xoá phần tử, bắt sự kiện, kiểm tra ô nhập (Lab 09).</p>
+      <div class="demo">
+        <div class="panel-box">
+          <h3>Sản phẩm</h3>
+          <div id="productList"></div>
+        </div>
+        <div class="panel-box">
+          <h3>Giỏ hàng</h3>
+          <div id="cartLines" aria-live="polite"></div>
+          <form class="coupon" id="couponForm" novalidate>
+            <label class="sr-only" for="couponInput" style="position:absolute;left:-9999px">Mã giảm giá</label>
+            <input type="text" id="couponInput" name="coupon" placeholder="Mã giảm giá" autocomplete="off">
+            <button class="btn small" type="submit">Áp dụng</button>
+          </form>
+          <p class="msg" id="couponMsg" role="status"></p>
+          <div class="total"><span>Tổng cộng</span><span id="cartTotal">0 ₫</span></div>
+          <p class="hint" style="margin-top:.8rem">Gợi ý: thử mã <strong>UEH10</strong> để giảm 10%.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- 3.5 Tự đánh giá sau khi hoàn thành -->
+  <section id="tu-danh-gia" aria-labelledby="h-danh-gia">
+    <div class="wrap">
+      <h2 id="h-danh-gia">Tự đánh giá sau khi hoàn thành</h2>
+      <div class="reflection">
+        <p>Qua ba bài Lab, mình nắm được nền tảng của JavaScript: biến, hàm, đối tượng, cách chọn và sửa phần tử bằng DOM, xử lý sự kiện, rồi dùng jQuery để viết gọn hơn. Bài hữu ích nhất là Lab 09, vì mình hiểu vì sao mã phải chạy sau khi DOM tải xong. Bài khó nhất là Lab 10, phần GET request: dữ liệu từ máy chủ ngoài có thể chậm hoặc lỗi, nên phải xử lý cả done, fail và always.</p>
+        <p>Mình có thể áp dụng vào website thương mại điện tử: kiểm tra biểu mẫu đăng ký, cập nhật tổng tiền giỏ hàng, xem trước ảnh sản phẩm. Mình cần luyện thêm cách tổ chức mã gọn gàng, gỡ lỗi bằng DevTools và viết mã dễ bảo trì.</p>
+      </div>
+    </div>
+  </section>
+</main>
+
+<footer class="site-footer">
+  <div class="wrap">
+    <p><strong>Nguyễn Phúc Hậu</strong> – MSSV 88252020074 – Lớp học phần 26C3INF50902701</p>
+    <p>Phát triển ứng dụng TMĐT, Đại học Kinh tế TP.HCM – GV: TS Nguyễn Mạnh Tuấn</p>
+    <p><a href="https://github.com/YOUR_GITHUB_USERNAME/YOUR_REPOSITORY" target="_blank" rel="noopener">GitHub Repository</a> · <a href="README.md">README</a></p>
+  </div>
+</footer>
+
+<script src="js/main.js"></script>
+</body>
+</html>

@@ -1,0 +1,98 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Lab 10 – JavaScript 3: jQuery</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Bitter:wght@500;700;800&family=DM+Sans:wght@400;500;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="../css/style.css">
+</head>
+<body>
+<header class="site-header">
+  <div class="wrap">
+    <a class="brand" href="../index.html">JS<span>/</span>Labs</a>
+    <nav class="site-nav" aria-label="Điều hướng Lab" style="display:flex">
+      <a href="../Lab08/index.html">Lab 08</a>
+      <a href="../Lab09/index.html">Lab 09</a>
+      <a href="../Lab10/index.html">Lab 10</a>
+    </nav>
+  </div>
+</header>
+
+<main>
+  <section class="lab-hero">
+    <div class="wrap">
+      <p class="crumbs"><a href="../index.html">Trang chủ</a> / Lab 10</p>
+      <h1>Lab 10 – JavaScript 3: jQuery</h1>
+      <p>Cài đặt jQuery, dùng bộ chọn, sự kiện, thao tác DOM, hiệu ứng, hoạt ảnh và gửi GET request xử lý bằng jqXHR.</p>
+      <p class="hint">Exercise 10.9 và 10.10 gọi web service của đề qua https; nếu máy chủ đó không phản hồi, trang hiển thị dữ liệu mẫu trong <code>data/cities-sample.json</code>.</p>
+    </div>
+  </section>
+  <section>
+    <div class="wrap">
+      <ol class="ex-list">
+      <li class="ex">
+        <span class="code">10.1</span>
+        <div><h3>Set up jQuery</h3><p>Nạp jQuery từ CDN kèm bản dự phòng cục bộ.</p></div>
+        <div class="links"><a class="btn small" href="Exercise01/index.html">Chạy bài</a></div>
+      </li>
+      <li class="ex">
+        <span class="code">10.2</span>
+        <div><h3>Basic selectors</h3><p>$(&quot;#id&quot;), html(), attr(), css(), addClass() trên tập phần tử.</p></div>
+        <div class="links"><a class="btn small" href="Exercise02/index.html">Chạy bài</a> <a class="btn small ghost" href="Exercise02/js/lab10-walkthrough02.js">Xem mã</a></div>
+      </li>
+      <li class="ex">
+        <span class="code">10.3</span>
+        <div><h3>Advanced selectors</h3><p>:password, :nth-child(4n), label:contains(&quot;word&quot;).</p></div>
+        <div class="links"><a class="btn small" href="Exercise03/index.html">Chạy bài</a> <a class="btn small ghost" href="Exercise03/js/lab10-walkthrough03.js">Xem mã</a></div>
+      </li>
+      <li class="ex">
+        <span class="code">10.4</span>
+        <div><h3>jQuery listeners</h3><p>click, on(), document ready, chuỗi sự kiện mousemove/mouseleave/click và off().</p></div>
+        <div class="links"><a class="btn small" href="Exercise04/index.html">Chạy bài</a> <a class="btn small ghost" href="Exercise04/js/lab10-walkthrough04.js">Xem mã</a></div>
+      </li>
+      <li class="ex">
+        <span class="code">10.5</span>
+        <div><h3>Inserting DOM elements</h3><p>after, before, append, prepend, appendTo, prependTo, insertBefore.</p></div>
+        <div class="links"><a class="btn small" href="Exercise05/index.html">Chạy bài</a> <a class="btn small ghost" href="Exercise05/js/lab10-walkthrough05.js">Xem mã</a></div>
+      </li>
+      <li class="ex">
+        <span class="code">10.6</span>
+        <div><h3>Simple jQuery animation</h3><p>fadeIn, fadeOut, fadeToggle, slideDown, slideUp, slideToggle.</p></div>
+        <div class="links"><a class="btn small" href="Exercise06/index.html">Chạy bài</a> <a class="btn small ghost" href="Exercise06/js/lab10-walkthrough06.js">Xem mã</a></div>
+      </li>
+      <li class="ex">
+        <span class="code">10.7</span>
+        <div><h3>More jQuery animation</h3><p>Xem trước ảnh lớn theo vị trí chuột, hiện dần bằng fadeIn.</p></div>
+        <div class="links"><a class="btn small" href="Exercise07/index.html">Chạy bài</a> <a class="btn small ghost" href="Exercise07/js/lab10-walkthrough07.js">Xem mã</a></div>
+      </li>
+      <li class="ex">
+        <span class="code">10.8</span>
+        <div><h3>Complex animations</h3><p>animate() nhiều thuộc tính và chuỗi hoạt ảnh nối tiếp.</p></div>
+        <div class="links"><a class="btn small" href="Exercise08/index.html">Chạy bài</a> <a class="btn small ghost" href="Exercise08/js/lab10-walkthrough08.js">Xem mã</a></div>
+      </li>
+      <li class="ex">
+        <span class="code">10.9</span>
+        <div><h3>GET requests</h3><p>$.get() lấy danh sách thành phố (JSON) và hiển thị bằng $.each().</p></div>
+        <div class="links"><a class="btn small" href="Exercise09/index.html">Chạy bài</a> <a class="btn small ghost" href="Exercise09/js/lab10-walkthrough09.js">Xem mã</a></div>
+      </li>
+      <li class="ex">
+        <span class="code">10.10</span>
+        <div><h3>jqXHR handling</h3><p>done, fail, always và biểu tượng đang tải.</p></div>
+        <div class="links"><a class="btn small" href="Exercise10/index.html">Chạy bài</a> <a class="btn small ghost" href="Exercise10/js/lab10-walkthrough10.js">Xem mã</a></div>
+      </li>
+      </ol>
+    </div>
+  </section>
+</main>
+
+<footer class="site-footer">
+  <div class="wrap">
+    <p><strong>Nguyễn Phúc Hậu</strong> – MSSV 88252020074 – Lớp học phần 26C3INF50902701</p>
+    <p><a href="../index.html">Về trang chủ JavaScript-Labs</a></p>
+  </div>
+</footer>
+</body>
+</html>

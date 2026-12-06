@@ -1,0 +1,40 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+   <meta charset="utf-8">
+   <title>Exercise 8.1 – Enabling/Disabling JavaScript</title>
+   <link rel="stylesheet" type="text/css" href="../css/lab08.css" />
+   <link rel="stylesheet" href="../../css/exercise-nav.css">
+   <style>
+     body { font-family: Arial, sans-serif; margin: 0 auto; max-width: 720px; padding: 1em; }
+     #jsStatus { font-size: 1.6em; font-weight: bold; padding: .6em 1em; border: 2px solid #777; border-radius: 6px; }
+     .hint { color: #444; line-height: 1.5; }
+   </style>
+</head>
+<body>
+<a class="exercise-nav" href="../index.html">&larr; Lab 08</a>
+
+<header>
+  <h1>Exercise 8.1 &ndash; Enabling/Disabling JavaScript</h1>
+</header>
+
+<p>Trang kiểm tra này làm đúng việc của trang <code>JavaScriptTest.php</code> trong đề:
+   hiển thị thông báo khác nhau tuỳ JavaScript đang bật hay tắt.</p>
+
+<!-- JavaScript bật: đoạn script chạy và ghi ra câu thông báo.
+     JavaScript tắt: trình duyệt bỏ qua <script> và hiển thị nội dung trong <noscript>. -->
+<p id="jsStatus">
+  <script>document.write("You have JavaScript enabled");</script>
+  <noscript>You have JavaScript disabled</noscript>
+</p>
+
+<h2>Cách bật/tắt JavaScript (Chrome)</h2>
+<ol class="hint">
+  <li>Mở <strong>Settings &rarr; Privacy and security &rarr; Site settings &rarr; JavaScript</strong>.</li>
+  <li>Chọn <em>Don't allow sites to use JavaScript</em> để tắt (hoặc thêm riêng trang này vào danh sách chặn).</li>
+  <li>Tải lại trang (F5) và quan sát thông báo thay đổi; làm ngược lại để bật lại.</li>
+</ol>
+<p class="hint">Trang gốc của đề:
+  <a href="http://examples.funwebdev.com/JavaScriptTest.php" target="_blank" rel="noopener">examples.funwebdev.com/JavaScriptTest.php</a></p>
+</body>
+</html>

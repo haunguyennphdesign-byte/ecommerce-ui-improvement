@@ -1,0 +1,38 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+   <meta charset="utf-8">
+   <title>Exercise 8.8 – JavaScript functions</title>
+   <link rel="stylesheet" type="text/css" href="../css/lab08.css" />
+   <script type="text/javascript" language="javascript" src="js/lab08-walkthrough08.js"></script>
+    <link rel="stylesheet" href="../../css/exercise-nav.css">
+</head>
+<body>
+<a class="exercise-nav" href="../index.html">&larr; Lab 08</a>
+<header>
+  <h1>Illustrating Function Usage</h1>
+</header>
+
+<h2>Output will go here</h2>
+
+<script>
+   // add function calls here
+   for (count = 1; count < 6; count++) {
+      document.write(outputBox(count));
+   }
+
+   // Bước 9: biến box khai báo bằng var trong hàm nên chỉ tồn tại bên trong hàm outputBox()
+   try {
+      console.log(box);
+   } catch (e) {
+      console.error("Bước 9: " + e.name + " - " + e.message);
+      document.write("<p><strong>Bước 9:</strong> <code>console.log(box)</code> gây lỗi <code>" +
+                     e.name + ": " + e.message + "</code> vì <code>box</code> chỉ có phạm vi trong hàm.</p>");
+   }
+</script>
+
+<footer>
+  <p><em>Copyright &copy; 2015</em></p>
+</footer>
+</body>
+</html>

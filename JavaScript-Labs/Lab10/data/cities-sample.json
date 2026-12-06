@@ -1,0 +1,42 @@
+[
+  {
+    "id": 1,
+    "name": "Calgary"
+  },
+  {
+    "id": 2,
+    "name": "Florence"
+  },
+  {
+    "id": 3,
+    "name": "Athens"
+  },
+  {
+    "id": 4,
+    "name": "Lunenburg"
+  },
+  {
+    "id": 5,
+    "name": "Battle"
+  },
+  {
+    "id": 6,
+    "name": "Venice"
+  },
+  {
+    "id": 7,
+    "name": "Rome"
+  },
+  {
+    "id": 8,
+    "name": "Paris"
+  },
+  {
+    "id": 9,
+    "name": "Berlin"
+  },
+  {
+    "id": 10,
+    "name": "Madrid"
+  }
+]
