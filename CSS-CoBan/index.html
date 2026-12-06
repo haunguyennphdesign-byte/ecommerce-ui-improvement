@@ -1,0 +1,205 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>CSS cơ bản - Lab 04</title>
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+  <header class="topbar">
+    <a class="brand" href="index.html">CSS cơ bản · Lab 04</a>
+    <nav aria-label="Điều hướng chính">
+      <a href="#gioi-thieu">Giới thiệu</a>
+      <a href="#bai-tap">Bài thực hành</a>
+      <a href="#kien-thuc">Kiến thức</a>
+      <a href="#tu-danh-gia">Tự đánh giá</a>
+    </nav>
+  </header>
+
+  <main>
+    <section class="hero">
+      <!-- Thông tin sinh viên; SỬA: đường dẫn GitHub -->
+      <div class="profile">
+        <p class="course">Phát triển ứng dụng thương mại điện tử</p>
+        <h1>Nguyễn Phúc Hậu</h1>
+        <dl class="info">
+          <dt>MSSV</dt><dd>88252020074</dd>
+          <dt>Lớp học phần</dt><dd>26C3INF50902701</dd>
+          <dt>GitHub</dt><dd>Chưa cập nhật đường dẫn</dd>
+        </dl>
+        <a class="button" href="#bai-tap">Xem các bài thực hành</a>
+      </div>
+
+      <!-- Hình minh hoạ Box Model; ảnh đại diện nằm ở lớp content -->
+      <figure class="boxmodel">
+        <div class="bm-margin"><span>margin</span>
+          <div class="bm-border"><span>border</span>
+            <div class="bm-padding"><span>padding</span>
+              <div class="bm-content">
+                <img src="images/avatar.jpg" alt="Ảnh đại diện của Nguyễn Phúc Hậu" width="200" height="200">
+              </div>
+            </div>
+          </div>
+        </div>
+        <figcaption>Box Model: bốn lớp của mọi phần tử HTML</figcaption>
+      </figure>
+    </section>
+
+    <section id="gioi-thieu">
+      <h2>Giới thiệu bài thực hành</h2>
+      <p>Lab 04 giúp em làm quen với CSS, công cụ quyết định giao diện của một trang web. Mục tiêu là biết đưa CSS vào tài liệu HTML, chọn đúng phần tử cần định dạng, hiểu thứ tự áp dụng quy tắc và dựng bố cục bằng Box Model.</p>
+      <p>HTML cho trang web cấu trúc, còn CSS làm cho nội dung dễ nhìn, dễ đọc và dễ thao tác trên cả máy tính lẫn điện thoại. Với website bán hàng, điều đó ảnh hưởng trực tiếp đến trải nghiệm của người mua.</p>
+    </section>
+
+    <section id="bai-tap">
+      <h2>Danh sách bài thực hành</h2>
+      <h3>Ba cách đưa CSS vào trang <small>Exercise 4.1 đến 4.3</small></h3>
+      <ul class="cards">
+        <li class="card">
+          <a href="Lab04/Exercise01/lab04-exercise01.html">
+            <span class="card-no">4.1</span>
+            <strong lang="en">Adding Styles</strong>
+            <span class="card-desc">Dùng inline styles để đổi màu chữ và màu nền của phần tử.</span>
+          </a>
+        </li>
+        <li class="card">
+          <a href="Lab04/Exercise02/lab04-exercise02.html">
+            <span class="card-no">4.2</span>
+            <strong lang="en">Embedded Style Sheets</strong>
+            <span class="card-desc">Khai báo CSS trong thẻ style, tìm hiểu cascade và thứ tự ưu tiên.</span>
+          </a>
+        </li>
+        <li class="card">
+          <a href="Lab04/Exercise03/lab04-exercise03.html">
+            <span class="card-no">4.3</span>
+            <strong lang="en">External Style Sheets</strong>
+            <span class="card-desc">Tách CSS ra file riêng và liên kết bằng thẻ link.</span>
+          </a>
+        </li>
+      </ul>
+      <h3>Bộ chọn CSS <small>Exercise 4.4 đến 4.7</small></h3>
+      <ul class="cards">
+        <li class="card">
+          <a href="Lab04/Exercise04/lab04-exercise04.html">
+            <span class="card-no">4.4</span>
+            <strong lang="en">Element, Class, and ID Selectors</strong>
+            <span class="card-desc">Dùng bộ chọn phần tử, class và id.</span>
+          </a>
+        </li>
+        <li class="card">
+          <a href="Lab04/Exercise05/lab04-exercise05.html">
+            <span class="card-no">4.5</span>
+            <strong lang="en">Attribute Selectors</strong>
+            <span class="card-desc">Dùng bộ chọn thuộc tính và các cách so khớp giá trị.</span>
+          </a>
+        </li>
+        <li class="card">
+          <a href="Lab04/Exercise06/lab04-exercise06.html">
+            <span class="card-no">4.6</span>
+            <strong lang="en">Pseudo Selectors and Lists</strong>
+            <span class="card-desc">Định dạng trạng thái liên kết và danh sách điều hướng.</span>
+          </a>
+        </li>
+        <li class="card">
+          <a href="Lab04/Exercise07/lab04-exercise07.html">
+            <span class="card-no">4.7</span>
+            <strong lang="en">Contextual Selectors</strong>
+            <span class="card-desc">Bộ chọn hậu duệ, con trực tiếp và phần tử cùng cấp.</span>
+          </a>
+        </li>
+      </ul>
+      <h3>Cascade, Box Model và nền <small>Exercise 4.8 đến 4.10</small></h3>
+      <ul class="cards">
+        <li class="card">
+          <a href="Lab04/Exercise08/lab04-exercise08.html">
+            <span class="card-no">4.8</span>
+            <strong lang="en">CSS Cascade</strong>
+            <span class="card-desc">Tìm hiểu cascade, specificity và thứ tự ưu tiên.</span>
+          </a>
+        </li>
+        <li class="card">
+          <a href="Lab04/Exercise09/lab04-exercise09.html">
+            <span class="card-no">4.9</span>
+            <strong lang="en">Borders, Margins, and Padding</strong>
+            <span class="card-desc">Vận dụng border, margin, padding và CSS reset.</span>
+          </a>
+        </li>
+        <li class="card">
+          <a href="Lab04/Exercise10/lab04-exercise10.html">
+            <span class="card-no">4.10</span>
+            <strong lang="en">Background Style</strong>
+            <span class="card-desc">Định dạng nền, hình nền, background-position và sprite.</span>
+          </a>
+        </li>
+      </ul>
+      <h3>Chữ và đoạn văn <small>Exercise 4.11 đến 4.13</small></h3>
+      <ul class="cards">
+        <li class="card">
+          <a href="Lab04/Exercise11/lab04-exercise11.html">
+            <span class="card-no">4.11</span>
+            <strong lang="en">CSS Font Sizes</strong>
+            <span class="card-desc">Thiết lập kích thước chữ bằng px, rem và đơn vị tương đối.</span>
+          </a>
+        </li>
+        <li class="card">
+          <a href="Lab04/Exercise12/lab04-exercise12.html">
+            <span class="card-no">4.12</span>
+            <strong lang="en">CSS Fonts</strong>
+            <span class="card-desc">Dùng font chữ và khai báo font bên ngoài.</span>
+          </a>
+        </li>
+        <li class="card">
+          <a href="Lab04/Exercise13/lab04-exercise13.html">
+            <span class="card-no">4.13</span>
+            <strong lang="en">CSS Paragraphs</strong>
+            <span class="card-desc">Căn lề, thụt đầu dòng, line-height, text-transform, letter-spacing, text-shadow.</span>
+          </a>
+        </li>
+      </ul>
+    </section>
+
+    <section id="kien-thuc">
+      <h2>Kiến thức và kỹ năng đã học</h2>
+      <dl class="knowledge">
+        <div>
+          <dt>Ba nơi đặt CSS</dt>
+          <dd>Inline hợp để thử nhanh một phần tử, thẻ style dùng cho riêng một trang, còn file .css ngoài giúp nhiều trang dùng chung và dễ sửa.</dd>
+        </div>
+        <div>
+          <dt>Chọn đúng phần tử</dt>
+          <dd>Ngoài tên thẻ, class và id, em có thể chọn theo thuộc tính, theo trạng thái như :hover hoặc theo vị trí của phần tử trong cây HTML.</dd>
+        </div>
+        <div>
+          <dt>Quy tắc nào thắng</dt>
+          <dd>Trình duyệt xét độ quan trọng, specificity rồi đến thứ tự khai báo. Hiểu điều này giúp sửa lỗi mà không phải lạm dụng !important.</dd>
+        </div>
+        <div>
+          <dt>Box Model</dt>
+          <dd>Mỗi phần tử là một hộp gồm content, padding, border và margin. Kiểm soát bốn lớp này thì bố cục mới đều và thoáng.</dd>
+        </div>
+        <div>
+          <dt>Nền và hình ảnh</dt>
+          <dd>Em đổi màu nền, đặt ảnh nền, canh vị trí và dùng sprite để gom nhiều biểu tượng vào một ảnh.</dd>
+        </div>
+        <div>
+          <dt>Chữ và đoạn văn</dt>
+          <dd>Chọn font, dùng đơn vị rem để cỡ chữ linh hoạt, chỉnh giãn dòng và căn lề để nội dung dễ đọc.</dd>
+        </div>
+      </dl>
+    </section>
+
+    <section id="tu-danh-gia">
+      <h2>Tự đánh giá</h2>
+      <p>Qua Lab 04, em hiểu cách tách nội dung HTML khỏi phần trình bày CSS, chọn đúng phần tử bằng nhiều loại bộ chọn và kiểm soát khoảng cách bằng Box Model.</p>
+      <p>Bài khó nhất với em là CSS Cascade, vì khi nhiều quy tắc cùng tác động, em phải tính specificity mới biết quy tắc nào được áp dụng.</p>
+      <p>Em có thể vận dụng vào website thương mại điện tử: thiết kế thẻ sản phẩm, menu điều hướng, nút mua hàng có hiệu ứng hover và khu vực đánh giá thống nhất về màu sắc, kiểu chữ.</p>
+      <p>Thời gian tới, em cần luyện thêm bố cục responsive bằng Flexbox, Grid và cách tổ chức file CSS gọn gàng hơn.</p>
+    </section>
+  </main>
+
+  <footer>
+    <p>Nguyễn Phúc Hậu · Bài thực hành CSS cơ bản · <a href="Lab04/index.html">Danh sách Exercise</a></p>
+  </footer>
+</body>
+</html>

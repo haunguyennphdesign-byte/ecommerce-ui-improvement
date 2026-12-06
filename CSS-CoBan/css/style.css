@@ -1,0 +1,138 @@
+/* ===== Biến dùng chung ===== */
+:root {
+  --ink: #17233a;
+  --muted: #55627a;
+  --paper: #f6f7fb;
+  --white: #ffffff;
+  --accent: #1d4ed8;
+  --margin: #f9cc9d;
+  --border: #fddc9a;
+  --padding: #c3deb7;
+  --content: #a9c9e8;
+}
+
+/* ===== Reset ===== */
+*, *::before, *::after { box-sizing: border-box; }
+body, h1, h2, h3, p, ul, dl, dd, figure { margin: 0; padding: 0; }
+
+html { scroll-behavior: smooth; }
+
+body {
+  background: var(--paper);
+  color: var(--ink);
+  font: 1rem/1.65 "Segoe UI", Roboto, Arial, sans-serif;
+}
+
+a { color: var(--accent); }
+a:hover { text-decoration-thickness: 2px; }
+a:focus-visible { outline: 3px solid var(--accent); outline-offset: 3px; }
+
+/* ===== Thanh điều hướng (contextual selectors) ===== */
+.topbar {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: space-between;
+  gap: 0.5rem 1.5rem;
+  padding: 1rem max(1.25rem, (100% - 66rem) / 2);
+  background: var(--ink);
+}
+.topbar a { color: var(--white); text-decoration: none; }
+.topbar .brand { font-weight: 700; }
+.topbar nav { display: flex; flex-wrap: wrap; gap: 0.25rem 1.25rem; }
+.topbar nav > a:hover { text-decoration: underline; }
+
+main { max-width: 68rem; margin: 0 auto; padding: 0 1.25rem; }
+section { padding: 3rem 0 0; }
+h1 { font-size: clamp(1.8rem, 5vw, 3rem); line-height: 1.2; }
+h2 { font-size: 1.6rem; margin-bottom: 1rem; border-bottom: 4px solid var(--ink); padding-bottom: 0.4rem; }
+h3 { font-size: 1.15rem; margin: 1.75rem 0 0.75rem; }
+h3 small { color: var(--muted); font-weight: 400; margin-left: 0.5rem; }
+section p { max-width: 46rem; }
+section p + p { margin-top: 0.75rem; }
+
+/* ===== Phần mở đầu ===== */
+.hero {
+  display: grid;
+  grid-template-columns: 1.1fr 1fr;
+  gap: 2.5rem;
+  align-items: center;
+}
+.course { color: var(--muted); }
+.info {
+  display: grid;
+  grid-template-columns: max-content 1fr;
+  gap: 0.35rem 1.25rem;
+  margin: 1.25rem 0 1.75rem;
+}
+.info dt { color: var(--muted); }
+.info dd { font-weight: 600; overflow-wrap: anywhere; }
+
+.button {
+  display: inline-block;
+  padding: 0.75rem 1.4rem;
+  border: 2px solid var(--accent);
+  border-radius: 6px;
+  background: var(--accent);
+  color: var(--white);
+  text-decoration: none;
+  font-weight: 600;
+}
+.button:hover { background: var(--white); color: var(--accent); }
+
+/* ===== Hình Box Model ===== */
+.boxmodel { text-align: center; }
+.boxmodel span { display: block; text-align: left; font: 0.8rem/1.6 Consolas, monospace; }
+.bm-margin  { background: var(--margin);  border: 2px dashed #8a5a2b; padding: 0.25rem 1.5rem 1.5rem; }
+.bm-border  { background: var(--border);  border: 2px solid  #8a6d1d; padding: 0.25rem 1.25rem 1.25rem; }
+.bm-padding { background: var(--padding); border: 2px dashed #3f6b32; padding: 0.25rem 1.25rem 1.25rem; }
+.bm-content { background: var(--content); padding: 0.75rem; }
+.bm-content img { display: block; width: 100%; max-width: 200px; height: auto; aspect-ratio: 1; object-fit: cover; margin: 0 auto; }
+figcaption { color: var(--muted); font-size: 0.9rem; margin-top: 0.5rem; }
+
+/* ===== Thẻ bài tập ===== */
+.cards {
+  list-style: none;
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(15rem, 1fr));
+  gap: 1rem;
+}
+.card a {
+  display: flex;
+  flex-direction: column;
+  gap: 0.35rem;
+  height: 100%;
+  padding: 1.1rem;
+  background: var(--white);
+  border: 1px solid #d5dbe8;
+  border-top: 6px solid var(--content);
+  border-radius: 8px;
+  color: inherit;
+  text-decoration: none;
+  transition: transform 0.15s, border-color 0.15s;
+}
+.card a:hover, .card a:focus-visible { transform: translateY(-3px); border-color: var(--accent); }
+.card-no { color: var(--accent); font: 700 1.3rem Consolas, monospace; }
+.card-desc { color: var(--muted); font-size: 0.92rem; }
+
+/* ===== Kiến thức ===== */
+.knowledge { display: grid; grid-template-columns: repeat(auto-fit, minmax(19rem, 1fr)); gap: 1.25rem; }
+.knowledge > div { border-left: 5px solid var(--padding); padding-left: 1rem; }
+.knowledge dt { font-weight: 700; }
+
+.list { margin: 1.5rem 0 0 1.25rem; }
+.list li + li { margin-top: 0.4rem; }
+.pending { margin-top: 1.5rem; padding: 1rem; border: 2px dashed #8a6d1d; background: #fff6df; }
+
+footer { margin-top: 3.5rem; padding: 1.5rem 1.25rem; text-align: center; background: var(--ink); color: var(--white); }
+footer a { color: var(--white); }
+
+/* ===== Điện thoại ===== */
+@media (max-width: 48rem) {
+  .hero { grid-template-columns: 1fr; }
+  h3 small { display: block; margin-left: 0; }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  html { scroll-behavior: auto; }
+  .card a { transition: none; }
+}
